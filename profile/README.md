@@ -29,6 +29,7 @@ We are core contributors to the [fiberseq](https://github.com/fiberseq) organiza
 | [**fibertools-rs**](https://github.com/fiberseq/fibertools-rs) | CLI and library for Fiber-seq data (Rust) |
 | [**FIRE**](https://github.com/fiberseq/FIRE) | Fiber-seq Inferred Regulatory Elements workflow |
 | [**Molecular-annotation-spec**](https://github.com/fiberseq/Molecular-annotation-spec) | Specification for molecular annotations |
+| [**fiberseq.github.io**](https://fiberseq.github.io/) | The computational guide to Fiber-seq |
 
 ## Workflows
 
