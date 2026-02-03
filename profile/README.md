@@ -20,6 +20,16 @@ We investigate **segmental duplications**—the most challenging and rapidly evo
 | [**SafFire**](https://github.com/vollgerlab/SafFire) | Alignment visualization |
 | [**SDA**](https://github.com/mrvollger/SDA) | Segmental Duplication Assembler |
 
+## Fiber-seq Projects
+
+We are core contributors to the [fiberseq](https://github.com/fiberseq) organization, developing tools for Fiber-seq chromatin accessibility analysis:
+
+| Tool | Description |
+|------|-------------|
+| [**fibertools-rs**](https://github.com/fiberseq/fibertools-rs) | CLI and library for Fiber-seq data (Rust) |
+| [**FIRE**](https://github.com/fiberseq/FIRE) | Fiber-seq Inferred Regulatory Elements workflow |
+| [**Molecular-annotation-spec**](https://github.com/fiberseq/Molecular-annotation-spec) | Specification for molecular annotations |
+
 ## Workflows
 
 - [**asm-to-reference-alignment**](https://github.com/vollgerlab/asm-to-reference-alignment) - Assembly-to-reference alignment pipeline
