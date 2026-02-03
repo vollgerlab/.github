@@ -37,10 +37,6 @@ We are core contributors to the [fiberseq](https://github.com/fiberseq) organiza
 - [**Rhodonite**](https://github.com/vollgerlab/Rhodonite) - Modular repeat masking workflow
 - [**fastCN-smk**](https://github.com/vollgerlab/fastCN-smk) - Copy number estimation workflow
 
-## Consortia
-
-We are active members of the [Telomere-to-Telomere Consortium](https://sites.google.com/ucsc.edu/t2tworkinggroup) and the [Human Pangenome Reference Consortium](https://humanpangenome.org/).
-
 ---
 
-[**vollgerlab.com**](https://vollgerlab.com/) | [**Join us**](https://vollgerlab.com/) — We're hiring postdocs, staff, and graduate students!
+[**vollgerlab.com**](https://vollgerlab.com/) 
